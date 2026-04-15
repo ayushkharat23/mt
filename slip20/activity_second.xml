@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/RLayout"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+
+    >
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ic_action_cont"
+        android:paddingRight="200dp"/>
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Contact"
+        android:layout_alignRight="@+id/img"
+        android:layout_marginTop="300dp"
+        android:layout_marginRight="70dp"
+    />
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Update Existing"
+        android:layout_alignRight="@+id/img"
+        android:layout_below="@+id/btn1"
+        android:layout_marginRight="70dp"
+        />
+
+
+    <ImageButton
+        android:id="@+id/imgBtn1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_action_call"
+        android:layout_below="@id/img"
+        android:layout_marginLeft="40dp"
+        />
+    <ImageButton
+        android:id="@+id/imgBtn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_action_contact"
+        android:layout_below="@id/img"
+        android:layout_marginLeft="100dp"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgBtn2"
+        android:text="Mobile"
+        android:id="@+id/txt1"
+        android:layout_marginLeft="45dp"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt2"
+        android:text="(650)250-000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_below="@id/txt1"
+        android:layout_marginLeft="45dp"
+        android:textColor="@color/black"
+        />
+    <ImageButton
+        android:id="@+id/imgBtn3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_action_call"
+        android:layout_marginTop="580dp"
+        android:layout_marginLeft="250dp"
+        />
+
+    <ImageButton
+        android:id="@+id/imgBtn4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_action_inbox"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="580dp"
+        />
+</RelativeLayout>

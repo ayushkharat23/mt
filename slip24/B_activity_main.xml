@@ -1,0 +1,43 @@
+ 
+5   <?xml version="1.0" encoding="utf-8"?>
+6   <LinearLayout
+7           xmlns:android="http://schemas.android.com/apk/res/android"
+8           android:layout_height="match_parent"
+9           android:layout_width="match_parent"
+10           android:orientation="vertical"
+11           android:layout_margin="50dp"
+12   
+13       >
+14       <TextView
+15           android:layout_width="match_parent"
+16           android:layout_height="wrap_content"
+17           android:text="Name: Mayur Ahire"
+18           android:textSize="30dp"
+19           android:textColor="@color/red"
+20           android:fontFamily="sans-serif"/>
+21   
+22       <TextView
+23           android:layout_width="match_parent"
+24           android:layout_height="wrap_content"
+25           android:text="Roll No: 16621"
+26           android:textSize="25dp"
+27           android:textColor="@color/orange"
+28           android:fontFamily="sans-serif-black"/>
+29   
+30       <TextView
+31           android:layout_width="match_parent"
+32           android:layout_height="wrap_content"
+33           android:text="Class: Msc.CS"
+34           android:textSize="20dp"
+35           android:textColor="@color/blue"
+36           android:fontFamily="sans-serif-medium"/>
+37   
+38       <TextView
+39           android:layout_width="match_parent"
+40           android:layout_height="wrap_content"
+41           android:text="Email-ID: mayurahire705@gmail.com"
+42           android:textSize="20dp"
+43           android:textColor="@color/black"
+44           android:fontFamily="sans-serif-condensed-medium"/>
+45   
+46   </LinearLayout>

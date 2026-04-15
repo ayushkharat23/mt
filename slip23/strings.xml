@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">A4A5</string>
+    <string-array name="course">
+        <item>Android</item>
+        <item>Web Tech</item>
+        <item>Operating System</item>
+        <item>DataBase</item>
+        <item>AI</item>
+    </string-array>
+</resources>
